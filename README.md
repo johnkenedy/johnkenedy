@@ -1,6 +1,6 @@
-### Hey, I'm John Kenedy !!
+### Hey, I'm John Kenedy!
 
-### I'm an **Mobile Software Engineer**, passionate about **Learning**.
+### I'm a **Senior Android Engineer**, passionate about **learning**.
 
 ---
 
@@ -8,16 +8,18 @@
 
 - **Compose & Architecture** (Building scalable UI)
 - **Kotlin Multiplatform** (Expanding to iOS/Web)
+- **[BriefBook](https://mybriefbook.com)**, my book-summary RPG, getting its drawn redesign on [video](https://www.youtube.com/@johnkenedy)
 - **Norwegian Language** (Level A2 and climbing! 🇳🇴)
 
 ---
 
 ## ✨ Professional Highlights
 
-- **5+ years** of professional Android development experience.
-- **Mobile Engineer at Aubay/Lufthansa**.
-- **Multilingual**: English (C1), Portuguese (Native), Norwegian (A2).
-- Experienced in high-scale apps like **Itaú**, **PagBank** and **Lufthansa**.
+- **6+ years** of professional Android development experience.
+- **Senior Android Engineer at Aubay**, building the **Lufthansa Group App**.
+- **Multilingual**: English (C2), Portuguese (Native), Norwegian (A2).
+- Experienced in high-scale apps like **Itaú**, **PagBank** and **Lufthansa Group**.
+- Portfolio with live Compose demos: **[johnkenedy.dev](https://johnkenedy.dev)**
 
 ---
 
@@ -58,10 +60,12 @@
 ## 📬 Reach Me
 
 <div align="left">
+  <a href="https://johnkenedy.dev" target="_blank"><img src="https://img.shields.io/badge/-johnkenedy.dev-%23E8A54B?style=for-the-badge"></a>
   <a href="https://www.linkedin.com/in/johnkenedy/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://www.youtube.com/@johnkenedy" target="_blank"><img src="https://img.shields.io/badge/-YouTube-%23FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
+  <a href="mailto:john@johnkenedy.dev"><img src="https://img.shields.io/badge/-john@johnkenedy.dev-D14836?style=for-the-badge"></a>
   <a href="https://www.instagram.com/eu.johnkenedy" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
-  <a href="mailto:johnkenedyneves@gmail.com"><img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="https://api.whatsapp.com/send?phone=5532999176631" target="_blank"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"></a>
+  <a href="https://wa.me/351923535309" target="_blank"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"></a>
 </div>
   
 
