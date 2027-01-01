@@ -8,7 +8,7 @@
 
 - **Compose & Architecture** (Building scalable UI)
 - **Kotlin Multiplatform** (Expanding to iOS/Web)
-- **[BriefBook](https://mybriefbook.com)**, my book-summary RPG, getting its drawn redesign on [video](https://www.youtube.com/@johnkenedy)
+- **[BriefBook](https://mybriefbook.com)**, my book-summary RPG, getting a hand-drawn redesign
 - **Norwegian Language** (Level A2 and climbing! 🇳🇴)
 
 ---
@@ -62,7 +62,6 @@
 <div align="left">
   <a href="https://johnkenedy.dev" target="_blank"><img src="https://img.shields.io/badge/-johnkenedy.dev-%23E8A54B?style=for-the-badge"></a>
   <a href="https://www.linkedin.com/in/johnkenedy/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="https://www.youtube.com/@johnkenedy" target="_blank"><img src="https://img.shields.io/badge/-YouTube-%23FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
   <a href="mailto:john@johnkenedy.dev"><img src="https://img.shields.io/badge/-john@johnkenedy.dev-D14836?style=for-the-badge"></a>
   <a href="https://www.instagram.com/eu.johnkenedy" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
   <a href="https://wa.me/351923535309" target="_blank"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"></a>
